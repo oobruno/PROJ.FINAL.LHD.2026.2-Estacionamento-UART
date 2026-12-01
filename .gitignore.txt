@@ -1,0 +1,14 @@
+db/
+incremental_db/
+output_files/
+simulation/
+timing/
+board/
+work/
+*.vcd
+*.wlf
+*.bak
+*.qws
+*.rpt
+*_assignment_defaults.qdf
+qar_info.json
