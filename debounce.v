@@ -9,7 +9,7 @@
 // Repiques mais curtos que N_CICLOS sao ignorados.
 //
 // Projeto : Controle de Estacionamento Inteligente com Supervisao UART
-// Placa   : Terasic DE10-Lite (Intel MAX 10 - 10M50DAF484C7G)
+// Placa   : Terasic DE10-Lite (Intel MAX 10 - 10M50DAF484C6GES)
 // =============================================================================
 module debounce #(
     parameter integer N_CICLOS = 500_000      // 10 ms @ 50 MHz
